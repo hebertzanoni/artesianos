@@ -1,1 +1,31 @@
+# Node
 node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Environment
+.env.local
+.env.development
+.env.production
+
+# VSCode / JetBrains
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.log
+tmp/
+
